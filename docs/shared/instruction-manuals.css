@@ -132,3 +132,8 @@ figure.side-by-side img {
   align-items: center;
   gap: 5px;
 }
+
+/* Invert images explicitly marked with the 'dark-invert' attribute */
+[data-md-color-scheme="slate"] figure img[dark-invert] {
+  filter: invert(1) hue-rotate(180deg);
+}

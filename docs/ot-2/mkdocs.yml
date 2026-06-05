@@ -52,6 +52,7 @@ nav:
       - Additional Documentation: additional-docs.md
       # - Open-Source Software: open-source.md
       - Product Support and Company Information: support.md
+  - Control SVGs with CSS: image-test.md
 
 theme:
   name: material
