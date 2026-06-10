@@ -52,6 +52,17 @@ local_scheme = 'no-local-version'
 [tool.hatch.build.targets.wheel]
 packages = ["hardware_testing"]
 exclude = [
+    "abr_tools",
+    "examples",
+    "gravimetric",
+    "labware",
+    "legacy_tests",
+    "modules",
+    "production_qc",
+    "production_qc_protocols",
+    "protocols",
+    "scripts",
+    "tools",
     "tests",
     "tests.*",
 ]

@@ -31,7 +31,7 @@ ssh_helper_ot3 = $(ssh_helper) -o HostkeyAlgorithms=+ssh-rsa -o PubkeyAcceptedAl
 
 # Source discovery
 # For the python sources
-ot_py_sources := $(filter %.py,$(shell $(SHX) find hardware_testing/))
+ot_py_sources := $(filter %.py,$(shell $(SHX) find hardware_testing/drivers hardware_testing/opentrons_api hardware_testing/data))
 ot_sources := $(ot_py_sources)
 
 # usb package options
